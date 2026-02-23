@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Citation</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <div class="title">Citation</div>
+      <div id="sourceCheck" class="check"></div>
+    </header>
+
+    <section class="modes">
+      <label class="radio">
+        <input type="radio" name="mode" value="page" checked />
+        Seite zitieren
+      </label>
+      <label class="radio">
+        <input type="radio" name="mode" value="image" />
+        Foto bibliografieren
+      </label>
+    </section>
+
+    <section class="actions">
+      <button id="btnExtract" class="primary">Extrahieren</button>
+      <button id="btnPickImage" class="secondary" disabled>Bild auswählen</button>
+    </section>
+
+    <section class="output">
+      <div class="label">Zitat</div>
+      <textarea id="out" rows="6" spellcheck="false" placeholder="Hier erscheint dein formatiertes Zitat..."></textarea>
+      <div class="row">
+        <button id="btnCopy" class="primary">Kopieren</button>
+        <button id="btnRefreshCheck" class="secondary">Check</button>
+      </div>
+      <div id="status" class="status"></div>
+    </section>
+
+    <details class="details">
+      <summary>Erkannte Daten (Debug)</summary>
+      <pre id="debug"></pre>
+    </details>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
